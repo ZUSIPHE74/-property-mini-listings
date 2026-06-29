@@ -8,6 +8,8 @@
   },
   "scripts": {
     "dev": "vite",
+    "server": "node server.js",
+    "start": "run-p dev server",
     "build": "vite build",
     "preview": "vite preview",
     "lint:oxlint": "oxlint . --fix -D correctness --ignore-path .gitignore",
